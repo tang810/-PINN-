@@ -1,0 +1,9 @@
+{
+  "mode": "eval",
+  "device": "cpu",
+  "data_path": "C:\\Users\\se42\\Desktop\\src\\PINN4Science\\Space_Physics\\DEV-DiT4Science\\data\\simul_airfoil_flow.npz",
+  "model_path": "C:\\Users\\se42\\Desktop\\src\\PINN4Science\\Space_Physics\\DEV-DiT4Science\\model\\dev_dit4science_surrogate.pt",
+  "mse": 0.051345646381378174,
+  "mae": 0.16485312581062317,
+  "r2": 0.247144255793055
+}

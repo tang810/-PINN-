@@ -1,0 +1,302 @@
+{
+    "name":  "PINN-RANS-EVM：基于简易代数涡粘模型的低雷诺数后向台阶流仿真",
+    "path":  "PINN4Science/Fluid_Mechanics/rans_backstep",
+    "description":  "PINN-RANS-EVM：基于简易代数涡粘模型的低雷诺数后向台阶流仿真 项目根目录，用于组织该案例的数据、模型、源码与结果。",
+    "submodules":  [
+                       {
+                           "name":  ".idea",
+                           "path":  "PINN4Science/Fluid_Mechanics/rans_backstep/.idea",
+                           "description":  ".idea 目录，包含该项目相关资源。",
+                           "submodules":  [
+                                              {
+                                                  "name":  "inspectionProfiles",
+                                                  "path":  "PINN4Science/Fluid_Mechanics/rans_backstep/.idea/inspectionProfiles",
+                                                  "description":  "inspectionProfiles 目录，包含该项目相关资源。",
+                                                  "submodules":  [
+
+                                                                 ],
+                                                  "files":  [
+                                                                {
+                                                                    "name":  "profiles_settings.xml",
+                                                                    "path":  "PINN4Science/Fluid_Mechanics/rans_backstep/.idea/inspectionProfiles/profiles_settings.xml",
+                                                                    "description":  "项目相关文件。",
+                                                                    "is_code_file":  false
+                                                                },
+                                                                {
+                                                                    "name":  "Project_Default.xml",
+                                                                    "path":  "PINN4Science/Fluid_Mechanics/rans_backstep/.idea/inspectionProfiles/Project_Default.xml",
+                                                                    "description":  "项目相关文件。",
+                                                                    "is_code_file":  false
+                                                                }
+                                                            ],
+                                                  "is_code_file":  false
+                                              }
+                                          ],
+                           "files":  [
+                                         {
+                                             "name":  ".gitignore",
+                                             "path":  "PINN4Science/Fluid_Mechanics/rans_backstep/.idea/.gitignore",
+                                             "description":  "项目相关文件。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "misc.xml",
+                                             "path":  "PINN4Science/Fluid_Mechanics/rans_backstep/.idea/misc.xml",
+                                             "description":  "项目相关文件。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "modules.xml",
+                                             "path":  "PINN4Science/Fluid_Mechanics/rans_backstep/.idea/modules.xml",
+                                             "description":  "项目相关文件。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "rans_backstep.iml",
+                                             "path":  "PINN4Science/Fluid_Mechanics/rans_backstep/.idea/rans_backstep.iml",
+                                             "description":  "项目相关文件。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "workspace.xml",
+                                             "path":  "PINN4Science/Fluid_Mechanics/rans_backstep/.idea/workspace.xml",
+                                             "description":  "项目相关文件。",
+                                             "is_code_file":  false
+                                         }
+                                     ],
+                           "is_code_file":  false
+                       },
+                       {
+                           "name":  "data",
+                           "path":  "PINN4Science/Fluid_Mechanics/rans_backstep/data",
+                           "description":  "数据目录，用于存放训练、测试或示例输入数据。",
+                           "submodules":  [
+
+                                          ],
+                           "files":  [
+                                         {
+                                             "name":  "f1_result_epoch200000.mat",
+                                             "path":  "PINN4Science/Fluid_Mechanics/rans_backstep/data/f1_result_epoch200000.mat",
+                                             "description":  "项目数据、配置或结果文件。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "Re1e5_backStep.mat",
+                                             "path":  "PINN4Science/Fluid_Mechanics/rans_backstep/data/Re1e5_backStep.mat",
+                                             "description":  "项目数据、配置或结果文件。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "Re1e5_backStep_BC_P.mat",
+                                             "path":  "PINN4Science/Fluid_Mechanics/rans_backstep/data/Re1e5_backStep_BC_P.mat",
+                                             "description":  "项目数据、配置或结果文件。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "Re1e5_backStep_BC_P_L8.mat",
+                                             "path":  "PINN4Science/Fluid_Mechanics/rans_backstep/data/Re1e5_backStep_BC_P_L8.mat",
+                                             "description":  "项目数据、配置或结果文件。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "Re1e5_backStep_BC_UV.mat",
+                                             "path":  "PINN4Science/Fluid_Mechanics/rans_backstep/data/Re1e5_backStep_BC_UV.mat",
+                                             "description":  "项目数据、配置或结果文件。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "Re1e5_backStep_BC_UV_L8.mat",
+                                             "path":  "PINN4Science/Fluid_Mechanics/rans_backstep/data/Re1e5_backStep_BC_UV_L8.mat",
+                                             "description":  "项目数据、配置或结果文件。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "Re1e5_backStep_L8.mat",
+                                             "path":  "PINN4Science/Fluid_Mechanics/rans_backstep/data/Re1e5_backStep_L8.mat",
+                                             "description":  "项目数据、配置或结果文件。",
+                                             "is_code_file":  false
+                                         }
+                                     ],
+                           "is_code_file":  false
+                       },
+                       {
+                           "name":  "model",
+                           "path":  "PINN4Science/Fluid_Mechanics/rans_backstep/model",
+                           "description":  "模型目录，用于存放训练得到的模型参数或检查点文件。",
+                           "submodules":  [
+
+                                          ],
+                           "files":  [
+                                         {
+                                             "name":  "model_loop90000.pth",
+                                             "path":  "PINN4Science/Fluid_Mechanics/rans_backstep/model/model_loop90000.pth",
+                                             "description":  "模型参数或训练检查点文件。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "winged_block_backstep_model.pt",
+                                             "path":  "PINN4Science/Fluid_Mechanics/rans_backstep/model/winged_block_backstep_model.pt",
+                                             "description":  "模型参数或训练检查点文件。",
+                                             "is_code_file":  false
+                                         }
+                                     ],
+                           "is_code_file":  false
+                       },
+                       {
+                           "name":  "results",
+                           "path":  "PINN4Science/Fluid_Mechanics/rans_backstep/results",
+                           "description":  "结果目录，用于存放可视化图像、评估指标或运行输出。",
+                           "submodules":  [
+
+                                          ],
+                           "files":  [
+                                         {
+                                             "name":  "l2_error_uv.png",
+                                             "path":  "PINN4Science/Fluid_Mechanics/rans_backstep/results/l2_error_uv.png",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "loss_functions.png",
+                                             "path":  "PINN4Science/Fluid_Mechanics/rans_backstep/results/loss_functions.png",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "uvp_comparison.png",
+                                             "path":  "PINN4Science/Fluid_Mechanics/rans_backstep/results/uvp_comparison.png",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         }
+                                     ],
+                           "is_code_file":  false
+                       },
+                       {
+                           "name":  "src",
+                           "path":  "PINN4Science/Fluid_Mechanics/rans_backstep/src",
+                           "description":  "源码目录，包含项目主要实现、训练、评估或工具模块。",
+                           "submodules":  [
+
+                                          ],
+                           "files":  [
+                                         {
+                                             "name":  "net.py",
+                                             "path":  "PINN4Science/Fluid_Mechanics/rans_backstep/src/net.py",
+                                             "description":  "Python 源代码文件。",
+                                             "is_code_file":  true
+                                         },
+                                         {
+                                             "name":  "pinn_solver_2D.py",
+                                             "path":  "PINN4Science/Fluid_Mechanics/rans_backstep/src/pinn_solver_2D.py",
+                                             "description":  "Python 源代码文件。",
+                                             "is_code_file":  true
+                                         },
+                                         {
+                                             "name":  "rans_data.py",
+                                             "path":  "PINN4Science/Fluid_Mechanics/rans_backstep/src/rans_data.py",
+                                             "description":  "Python 源代码文件。",
+                                             "is_code_file":  true
+                                         },
+                                         {
+                                             "name":  "runner.py",
+                                             "path":  "PINN4Science/Fluid_Mechanics/rans_backstep/src/runner.py",
+                                             "description":  "Python 源代码文件。",
+                                             "is_code_file":  true
+                                         },
+                                         {
+                                             "name":  "tools.py",
+                                             "path":  "PINN4Science/Fluid_Mechanics/rans_backstep/src/tools.py",
+                                             "description":  "Python 源代码文件。",
+                                             "is_code_file":  true
+                                         },
+                                         {
+                                             "name":  "visualize_results.py",
+                                             "path":  "PINN4Science/Fluid_Mechanics/rans_backstep/src/visualize_results.py",
+                                             "description":  "Python 源代码文件。",
+                                             "is_code_file":  true
+                                         }
+                                     ],
+                           "is_code_file":  false
+                       },
+                       {
+                           "name":  "viz",
+                           "path":  "PINN4Science/Fluid_Mechanics/rans_backstep/viz",
+                           "description":  "结果目录，用于存放可视化图像、评估指标或运行输出。",
+                           "submodules":  [
+
+                                          ],
+                           "files":  [
+                                         {
+                                             "name":  "uv_contour.png",
+                                             "path":  "PINN4Science/Fluid_Mechanics/rans_backstep/viz/uv_contour.png",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "UV_error2.png",
+                                             "path":  "PINN4Science/Fluid_Mechanics/rans_backstep/viz/UV_error2.png",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "UV_loss2.png",
+                                             "path":  "PINN4Science/Fluid_Mechanics/rans_backstep/viz/UV_loss2.png",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "图十八.png",
+                                             "path":  "PINN4Science/Fluid_Mechanics/rans_backstep/viz/图十八.png",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "图十二.png",
+                                             "path":  "PINN4Science/Fluid_Mechanics/rans_backstep/viz/图十二.png",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "图十九.png",
+                                             "path":  "PINN4Science/Fluid_Mechanics/rans_backstep/viz/图十九.png",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "图十六.png",
+                                             "path":  "PINN4Science/Fluid_Mechanics/rans_backstep/viz/图十六.png",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "图十七.png",
+                                             "path":  "PINN4Science/Fluid_Mechanics/rans_backstep/viz/图十七.png",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         }
+                                     ],
+                           "is_code_file":  false
+                       }
+                   ],
+    "files":  [
+                  {
+                      "name":  "main_page.png",
+                      "path":  "PINN4Science/Fluid_Mechanics/rans_backstep/main_page.png",
+                      "description":  "项目可视化结果或说明图片。",
+                      "is_code_file":  false
+                  },
+                  {
+                      "name":  "rans_backstep_main.py",
+                      "path":  "PINN4Science/Fluid_Mechanics/rans_backstep/rans_backstep_main.py",
+                      "description":  "项目主入口脚本。",
+                      "is_code_file":  true
+                  },
+                  {
+                      "name":  "README.md",
+                      "path":  "PINN4Science/Fluid_Mechanics/rans_backstep/README.md",
+                      "description":  "项目说明文档。",
+                      "is_code_file":  false
+                  }
+              ],
+    "is_code_file":  false
+}

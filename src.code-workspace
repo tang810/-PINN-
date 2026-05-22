@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../物理热-流-固-电文献"
+		},
+		{
+			"path": "../../Downloads/ALPHA-KREforAerospace-main"
+		}
+	],
+	"settings": {
+		"Codegeex.RepoIndex": true
+	}
+}

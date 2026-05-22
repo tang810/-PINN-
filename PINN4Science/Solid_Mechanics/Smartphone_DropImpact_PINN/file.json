@@ -1,0 +1,336 @@
+{
+    "name":  "基于 PINN 的电子设备跌落冲击力学应力预测",
+    "path":  "PINN4Science/Solid_Mechanics/Smartphone_DropImpact_PINN",
+    "description":  "基于 PINN 的电子设备跌落冲击力学应力预测 项目根目录，用于组织该案例的数据、模型、源码与结果。",
+    "submodules":  [
+                       {
+                           "name":  "data",
+                           "path":  "PINN4Science/Solid_Mechanics/Smartphone_DropImpact_PINN/data",
+                           "description":  "数据目录，用于存放训练、测试或示例输入数据。",
+                           "submodules":  [
+
+                                          ],
+                           "files":  [
+                                         {
+                                             "name":  "phone_drop_case.yaml",
+                                             "path":  "PINN4Science/Solid_Mechanics/Smartphone_DropImpact_PINN/data/phone_drop_case.yaml",
+                                             "description":  "项目相关文件。",
+                                             "is_code_file":  false
+                                         }
+                                     ],
+                           "is_code_file":  false
+                       },
+                       {
+                           "name":  "model",
+                           "path":  "PINN4Science/Solid_Mechanics/Smartphone_DropImpact_PINN/model",
+                           "description":  "模型目录，用于存放训练得到的模型参数或检查点文件。",
+                           "submodules":  [
+
+                                          ],
+                           "files":  [
+                                         {
+                                             "name":  "pinn_phone_drop.pt",
+                                             "path":  "PINN4Science/Solid_Mechanics/Smartphone_DropImpact_PINN/model/pinn_phone_drop.pt",
+                                             "description":  "模型参数或训练检查点文件。",
+                                             "is_code_file":  false
+                                         }
+                                     ],
+                           "is_code_file":  false
+                       },
+                       {
+                           "name":  "results",
+                           "path":  "PINN4Science/Solid_Mechanics/Smartphone_DropImpact_PINN/results",
+                           "description":  "结果目录，用于存放可视化图像、评估指标或运行输出。",
+                           "submodules":  [
+
+                                          ],
+                           "files":  [
+                                         {
+                                             "name":  "max_stress_vs_time.png",
+                                             "path":  "PINN4Science/Solid_Mechanics/Smartphone_DropImpact_PINN/results/max_stress_vs_time.png",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "phone_drop_0.25ms.png",
+                                             "path":  "PINN4Science/Solid_Mechanics/Smartphone_DropImpact_PINN/results/phone_drop_0.25ms.png",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "phone_drop_0.50ms.png",
+                                             "path":  "PINN4Science/Solid_Mechanics/Smartphone_DropImpact_PINN/results/phone_drop_0.50ms.png",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "phone_drop_0.75ms.png",
+                                             "path":  "PINN4Science/Solid_Mechanics/Smartphone_DropImpact_PINN/results/phone_drop_0.75ms.png",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "phone_drop_1.00ms.png",
+                                             "path":  "PINN4Science/Solid_Mechanics/Smartphone_DropImpact_PINN/results/phone_drop_1.00ms.png",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "phone_drop_1.25ms.png",
+                                             "path":  "PINN4Science/Solid_Mechanics/Smartphone_DropImpact_PINN/results/phone_drop_1.25ms.png",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "phone_drop_1.50ms.png",
+                                             "path":  "PINN4Science/Solid_Mechanics/Smartphone_DropImpact_PINN/results/phone_drop_1.50ms.png",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "phone_drop_1.75ms.png",
+                                             "path":  "PINN4Science/Solid_Mechanics/Smartphone_DropImpact_PINN/results/phone_drop_1.75ms.png",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "phone_drop_2.00ms.png",
+                                             "path":  "PINN4Science/Solid_Mechanics/Smartphone_DropImpact_PINN/results/phone_drop_2.00ms.png",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "phone_drop_2.25ms.png",
+                                             "path":  "PINN4Science/Solid_Mechanics/Smartphone_DropImpact_PINN/results/phone_drop_2.25ms.png",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "phone_drop_2.50ms.png",
+                                             "path":  "PINN4Science/Solid_Mechanics/Smartphone_DropImpact_PINN/results/phone_drop_2.50ms.png",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "phone_drop_2.75ms.png",
+                                             "path":  "PINN4Science/Solid_Mechanics/Smartphone_DropImpact_PINN/results/phone_drop_2.75ms.png",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "phone_drop_3.00ms.png",
+                                             "path":  "PINN4Science/Solid_Mechanics/Smartphone_DropImpact_PINN/results/phone_drop_3.00ms.png",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "phone_drop_3.25ms.png",
+                                             "path":  "PINN4Science/Solid_Mechanics/Smartphone_DropImpact_PINN/results/phone_drop_3.25ms.png",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "phone_drop_3.50ms.png",
+                                             "path":  "PINN4Science/Solid_Mechanics/Smartphone_DropImpact_PINN/results/phone_drop_3.50ms.png",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "phone_drop_3.75ms.png",
+                                             "path":  "PINN4Science/Solid_Mechanics/Smartphone_DropImpact_PINN/results/phone_drop_3.75ms.png",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "phone_drop_4.00ms.png",
+                                             "path":  "PINN4Science/Solid_Mechanics/Smartphone_DropImpact_PINN/results/phone_drop_4.00ms.png",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "phone_drop_4.25ms.png",
+                                             "path":  "PINN4Science/Solid_Mechanics/Smartphone_DropImpact_PINN/results/phone_drop_4.25ms.png",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "phone_drop_4.50ms.png",
+                                             "path":  "PINN4Science/Solid_Mechanics/Smartphone_DropImpact_PINN/results/phone_drop_4.50ms.png",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "phone_drop_4.75ms.png",
+                                             "path":  "PINN4Science/Solid_Mechanics/Smartphone_DropImpact_PINN/results/phone_drop_4.75ms.png",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "phone_drop_5.00ms.png",
+                                             "path":  "PINN4Science/Solid_Mechanics/Smartphone_DropImpact_PINN/results/phone_drop_5.00ms.png",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "phone_drop_5.25ms.png",
+                                             "path":  "PINN4Science/Solid_Mechanics/Smartphone_DropImpact_PINN/results/phone_drop_5.25ms.png",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "phone_drop_5.50ms.png",
+                                             "path":  "PINN4Science/Solid_Mechanics/Smartphone_DropImpact_PINN/results/phone_drop_5.50ms.png",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "phone_drop_5.75ms.png",
+                                             "path":  "PINN4Science/Solid_Mechanics/Smartphone_DropImpact_PINN/results/phone_drop_5.75ms.png",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "phone_drop_6.00ms.png",
+                                             "path":  "PINN4Science/Solid_Mechanics/Smartphone_DropImpact_PINN/results/phone_drop_6.00ms.png",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "phone_drop_6.25ms.png",
+                                             "path":  "PINN4Science/Solid_Mechanics/Smartphone_DropImpact_PINN/results/phone_drop_6.25ms.png",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "phone_drop_6.50ms.png",
+                                             "path":  "PINN4Science/Solid_Mechanics/Smartphone_DropImpact_PINN/results/phone_drop_6.50ms.png",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "phone_drop_6.75ms.png",
+                                             "path":  "PINN4Science/Solid_Mechanics/Smartphone_DropImpact_PINN/results/phone_drop_6.75ms.png",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "phone_drop_7.00ms.png",
+                                             "path":  "PINN4Science/Solid_Mechanics/Smartphone_DropImpact_PINN/results/phone_drop_7.00ms.png",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "phone_drop_7.25ms.png",
+                                             "path":  "PINN4Science/Solid_Mechanics/Smartphone_DropImpact_PINN/results/phone_drop_7.25ms.png",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "phone_drop_7.50ms.png",
+                                             "path":  "PINN4Science/Solid_Mechanics/Smartphone_DropImpact_PINN/results/phone_drop_7.50ms.png",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "phone_drop_stress.gif",
+                                             "path":  "PINN4Science/Solid_Mechanics/Smartphone_DropImpact_PINN/results/phone_drop_stress.gif",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "phone_drop_t_best.png",
+                                             "path":  "PINN4Science/Solid_Mechanics/Smartphone_DropImpact_PINN/results/phone_drop_t_best.png",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "phone_drop_triptych.png",
+                                             "path":  "PINN4Science/Solid_Mechanics/Smartphone_DropImpact_PINN/results/phone_drop_triptych.png",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "stress_field_t0.25ms_simple.png",
+                                             "path":  "PINN4Science/Solid_Mechanics/Smartphone_DropImpact_PINN/results/stress_field_t0.25ms_simple.png",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "stress_field_t1.00ms_simple.png",
+                                             "path":  "PINN4Science/Solid_Mechanics/Smartphone_DropImpact_PINN/results/stress_field_t1.00ms_simple.png",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "stress_field_t5.00ms_simple.png",
+                                             "path":  "PINN4Science/Solid_Mechanics/Smartphone_DropImpact_PINN/results/stress_field_t5.00ms_simple.png",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         }
+                                     ],
+                           "is_code_file":  false
+                       },
+                       {
+                           "name":  "src",
+                           "path":  "PINN4Science/Solid_Mechanics/Smartphone_DropImpact_PINN/src",
+                           "description":  "源码目录，包含项目主要实现、训练、评估或工具模块。",
+                           "submodules":  [
+
+                                          ],
+                           "files":  [
+                                         {
+                                             "name":  "__init__.py",
+                                             "path":  "PINN4Science/Solid_Mechanics/Smartphone_DropImpact_PINN/src/__init__.py",
+                                             "description":  "Python 源代码文件。",
+                                             "is_code_file":  true
+                                         },
+                                         {
+                                             "name":  "data_utils.py",
+                                             "path":  "PINN4Science/Solid_Mechanics/Smartphone_DropImpact_PINN/src/data_utils.py",
+                                             "description":  "Python 源代码文件。",
+                                             "is_code_file":  true
+                                         },
+                                         {
+                                             "name":  "pinn_model.py",
+                                             "path":  "PINN4Science/Solid_Mechanics/Smartphone_DropImpact_PINN/src/pinn_model.py",
+                                             "description":  "Python 源代码文件。",
+                                             "is_code_file":  true
+                                         },
+                                         {
+                                             "name":  "postprocess.py",
+                                             "path":  "PINN4Science/Solid_Mechanics/Smartphone_DropImpact_PINN/src/postprocess.py",
+                                             "description":  "Python 源代码文件。",
+                                             "is_code_file":  true
+                                         },
+                                         {
+                                             "name":  "runner.py",
+                                             "path":  "PINN4Science/Solid_Mechanics/Smartphone_DropImpact_PINN/src/runner.py",
+                                             "description":  "Python 源代码文件。",
+                                             "is_code_file":  true
+                                         },
+                                         {
+                                             "name":  "trainer.py",
+                                             "path":  "PINN4Science/Solid_Mechanics/Smartphone_DropImpact_PINN/src/trainer.py",
+                                             "description":  "Python 源代码文件。",
+                                             "is_code_file":  true
+                                         }
+                                     ],
+                           "is_code_file":  false
+                       }
+                   ],
+    "files":  [
+                  {
+                      "name":  "README.md",
+                      "path":  "PINN4Science/Solid_Mechanics/Smartphone_DropImpact_PINN/README.md",
+                      "description":  "项目说明文档。",
+                      "is_code_file":  false
+                  },
+                  {
+                      "name":  "Smartphone_DropImpact_PINN_main.py",
+                      "path":  "PINN4Science/Solid_Mechanics/Smartphone_DropImpact_PINN/Smartphone_DropImpact_PINN_main.py",
+                      "description":  "项目主入口脚本。",
+                      "is_code_file":  true
+                  }
+              ],
+    "is_code_file":  false
+}

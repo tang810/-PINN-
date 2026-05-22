@@ -1,0 +1,261 @@
+{
+    "name":  "微悬臂梁谐振器：基于 PINN 的结构几何参数逆向反演",
+    "path":  "PINN4Science/MEMS/微悬臂梁谐振器_几何参数wtlt反演",
+    "description":  "微悬臂梁谐振器：基于 PINN 的结构几何参数逆向反演 项目根目录，用于组织该案例的数据、模型、源码与结果。",
+    "submodules":  [
+                       {
+                           "name":  "data",
+                           "path":  "PINN4Science/MEMS/微悬臂梁谐振器_几何参数wtlt反演/data",
+                           "description":  "数据目录，用于存放训练、测试或示例输入数据。",
+                           "submodules":  [
+
+                                          ],
+                           "files":  [
+                                         {
+                                             "name":  "norm_scalers_big.pkl",
+                                             "path":  "PINN4Science/MEMS/微悬臂梁谐振器_几何参数wtlt反演/data/norm_scalers_big.pkl",
+                                             "description":  "项目相关文件。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "standard_scalers_wtlt_indep.pkl",
+                                             "path":  "PINN4Science/MEMS/微悬臂梁谐振器_几何参数wtlt反演/data/standard_scalers_wtlt_indep.pkl",
+                                             "description":  "项目相关文件。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "wt_lt_big.h5",
+                                             "path":  "PINN4Science/MEMS/微悬臂梁谐振器_几何参数wtlt反演/data/wt_lt_big.h5",
+                                             "description":  "项目相关文件。",
+                                             "is_code_file":  false
+                                         }
+                                     ],
+                           "is_code_file":  false
+                       },
+                       {
+                           "name":  "model",
+                           "path":  "PINN4Science/MEMS/微悬臂梁谐振器_几何参数wtlt反演/model",
+                           "description":  "模型目录，用于存放训练得到的模型参数或检查点文件。",
+                           "submodules":  [
+
+                                          ],
+                           "files":  [
+                                         {
+                                             "name":  "wtlt_big_pinn.pt",
+                                             "path":  "PINN4Science/MEMS/微悬臂梁谐振器_几何参数wtlt反演/model/wtlt_big_pinn.pt",
+                                             "description":  "模型参数或训练检查点文件。",
+                                             "is_code_file":  false
+                                         }
+                                     ],
+                           "is_code_file":  false
+                       },
+                       {
+                           "name":  "results",
+                           "path":  "PINN4Science/MEMS/微悬臂梁谐振器_几何参数wtlt反演/results",
+                           "description":  "结果目录，用于存放可视化图像、评估指标或运行输出。",
+                           "submodules":  [
+                                              {
+                                                  "name":  "wtlt_big_pinn",
+                                                  "path":  "PINN4Science/MEMS/微悬臂梁谐振器_几何参数wtlt反演/results/wtlt_big_pinn",
+                                                  "description":  "wtlt_big_pinn 目录，包含该项目相关资源。",
+                                                  "submodules":  [
+
+                                                                 ],
+                                                  "files":  [
+                                                                {
+                                                                    "name":  "1_loss_curve_data.png",
+                                                                    "path":  "PINN4Science/MEMS/微悬臂梁谐振器_几何参数wtlt反演/results/wtlt_big_pinn/1_loss_curve_data.png",
+                                                                    "description":  "项目可视化结果或说明图片。",
+                                                                    "is_code_file":  false
+                                                                },
+                                                                {
+                                                                    "name":  "2_error_heatmap.png",
+                                                                    "path":  "PINN4Science/MEMS/微悬臂梁谐振器_几何参数wtlt反演/results/wtlt_big_pinn/2_error_heatmap.png",
+                                                                    "description":  "项目可视化结果或说明图片。",
+                                                                    "is_code_file":  false
+                                                                },
+                                                                {
+                                                                    "name":  "3_distribution_comparison.png",
+                                                                    "path":  "PINN4Science/MEMS/微悬臂梁谐振器_几何参数wtlt反演/results/wtlt_big_pinn/3_distribution_comparison.png",
+                                                                    "description":  "项目可视化结果或说明图片。",
+                                                                    "is_code_file":  false
+                                                                },
+                                                                {
+                                                                    "name":  "4_beam_animation.gif",
+                                                                    "path":  "PINN4Science/MEMS/微悬臂梁谐振器_几何参数wtlt反演/results/wtlt_big_pinn/4_beam_animation.gif",
+                                                                    "description":  "项目可视化结果或说明图片。",
+                                                                    "is_code_file":  false
+                                                                }
+                                                            ],
+                                                  "is_code_file":  false
+                                              }
+                                          ],
+                           "files":  [
+                                         {
+                                             "name":  "1_loss_curve_data.png",
+                                             "path":  "PINN4Science/MEMS/微悬臂梁谐振器_几何参数wtlt反演/results/1_loss_curve_data.png",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "2_error_heatmap.png",
+                                             "path":  "PINN4Science/MEMS/微悬臂梁谐振器_几何参数wtlt反演/results/2_error_heatmap.png",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "3_distribution_comparison.png",
+                                             "path":  "PINN4Science/MEMS/微悬臂梁谐振器_几何参数wtlt反演/results/3_distribution_comparison.png",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "4_beam_animation.gif",
+                                             "path":  "PINN4Science/MEMS/微悬臂梁谐振器_几何参数wtlt反演/results/4_beam_animation.gif",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         }
+                                     ],
+                           "is_code_file":  false
+                       },
+                       {
+                           "name":  "src",
+                           "path":  "PINN4Science/MEMS/微悬臂梁谐振器_几何参数wtlt反演/src",
+                           "description":  "源码目录，包含项目主要实现、训练、评估或工具模块。",
+                           "submodules":  [
+
+                                          ],
+                           "files":  [
+                                         {
+                                             "name":  "data_utils.py",
+                                             "path":  "PINN4Science/MEMS/微悬臂梁谐振器_几何参数wtlt反演/src/data_utils.py",
+                                             "description":  "Python 源代码文件。",
+                                             "is_code_file":  true
+                                         },
+                                         {
+                                             "name":  "infer.py",
+                                             "path":  "PINN4Science/MEMS/微悬臂梁谐振器_几何参数wtlt反演/src/infer.py",
+                                             "description":  "Python 源代码文件。",
+                                             "is_code_file":  true
+                                         },
+                                         {
+                                             "name":  "losses.py",
+                                             "path":  "PINN4Science/MEMS/微悬臂梁谐振器_几何参数wtlt反演/src/losses.py",
+                                             "description":  "Python 源代码文件。",
+                                             "is_code_file":  true
+                                         },
+                                         {
+                                             "name":  "models.py",
+                                             "path":  "PINN4Science/MEMS/微悬臂梁谐振器_几何参数wtlt反演/src/models.py",
+                                             "description":  "Python 源代码文件。",
+                                             "is_code_file":  true
+                                         },
+                                         {
+                                             "name":  "trainer.py",
+                                             "path":  "PINN4Science/MEMS/微悬臂梁谐振器_几何参数wtlt反演/src/trainer.py",
+                                             "description":  "Python 源代码文件。",
+                                             "is_code_file":  true
+                                         },
+                                         {
+                                             "name":  "viz.py",
+                                             "path":  "PINN4Science/MEMS/微悬臂梁谐振器_几何参数wtlt反演/src/viz.py",
+                                             "description":  "Python 源代码文件。",
+                                             "is_code_file":  true
+                                         }
+                                     ],
+                           "is_code_file":  false
+                       },
+                       {
+                           "name":  "viz",
+                           "path":  "PINN4Science/MEMS/微悬臂梁谐振器_几何参数wtlt反演/viz",
+                           "description":  "结果目录，用于存放可视化图像、评估指标或运行输出。",
+                           "submodules":  [
+
+                                          ],
+                           "files":  [
+                                         {
+                                             "name":  "3d_error_plot.png",
+                                             "path":  "PINN4Science/MEMS/微悬臂梁谐振器_几何参数wtlt反演/viz/3d_error_plot.png",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "beam_animation.gif",
+                                             "path":  "PINN4Science/MEMS/微悬臂梁谐振器_几何参数wtlt反演/viz/beam_animation.gif",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "beam_object_focus_animation_rotate.gif",
+                                             "path":  "PINN4Science/MEMS/微悬臂梁谐振器_几何参数wtlt反演/viz/beam_object_focus_animation_rotate.gif",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "DampSpringMass.png",
+                                             "path":  "PINN4Science/MEMS/微悬臂梁谐振器_几何参数wtlt反演/viz/DampSpringMass.png",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "Device.jpeg",
+                                             "path":  "PINN4Science/MEMS/微悬臂梁谐振器_几何参数wtlt反演/viz/Device.jpeg",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "error_heatmap.png",
+                                             "path":  "PINN4Science/MEMS/微悬臂梁谐振器_几何参数wtlt反演/viz/error_heatmap.png",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "inverse_arrow_sampled.png",
+                                             "path":  "PINN4Science/MEMS/微悬臂梁谐振器_几何参数wtlt反演/viz/inverse_arrow_sampled.png",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "loss_curve.png",
+                                             "path":  "PINN4Science/MEMS/微悬臂梁谐振器_几何参数wtlt反演/viz/loss_curve.png",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "param_distribution_comparison.png",
+                                             "path":  "PINN4Science/MEMS/微悬臂梁谐振器_几何参数wtlt反演/viz/param_distribution_comparison.png",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "preprocess_data.png",
+                                             "path":  "PINN4Science/MEMS/微悬臂梁谐振器_几何参数wtlt反演/viz/preprocess_data.png",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         },
+                                         {
+                                             "name":  "preprocess_data_norm.jpg",
+                                             "path":  "PINN4Science/MEMS/微悬臂梁谐振器_几何参数wtlt反演/viz/preprocess_data_norm.jpg",
+                                             "description":  "项目可视化结果或说明图片。",
+                                             "is_code_file":  false
+                                         }
+                                     ],
+                           "is_code_file":  false
+                       }
+                   ],
+    "files":  [
+                  {
+                      "name":  "README.md",
+                      "path":  "PINN4Science/MEMS/微悬臂梁谐振器_几何参数wtlt反演/README.md",
+                      "description":  "项目说明文档。",
+                      "is_code_file":  false
+                  },
+                  {
+                      "name":  "微悬臂梁谐振器_几何参数wtlt反演_main.py",
+                      "path":  "PINN4Science/MEMS/微悬臂梁谐振器_几何参数wtlt反演/微悬臂梁谐振器_几何参数wtlt反演_main.py",
+                      "description":  "项目主入口脚本。",
+                      "is_code_file":  true
+                  }
+              ],
+    "is_code_file":  false
+}

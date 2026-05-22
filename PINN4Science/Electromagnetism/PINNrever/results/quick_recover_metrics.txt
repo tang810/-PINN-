@@ -1,0 +1,10 @@
+tau_mean=0.30902100
+tau_std=0.10213139
+tau_min=0.06566654
+tau_max=0.50156641
+u_mse=0.18700998
+u_mae=0.40999490
+loss_total=0.46491444
+loss_pde=0.14884180
+loss_bc=0.11417845
+loss_data=0.18700998

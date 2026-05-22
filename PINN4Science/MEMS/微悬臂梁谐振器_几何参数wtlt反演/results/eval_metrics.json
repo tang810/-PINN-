@@ -1,0 +1,10 @@
+{
+  "model_path": "C:\\Users\\se42\\Desktop\\src\\PINN4Science\\MEMS\\微悬臂梁谐振器_几何参数wtlt反演\\model\\wtlt_big_pinn.pt",
+  "data_path": "C:\\Users\\se42\\Desktop\\src\\PINN4Science\\MEMS\\微悬臂梁谐振器_几何参数wtlt反演\\data\\wt_lt_big.h5",
+  "scaler_path": "C:\\Users\\se42\\Desktop\\src\\PINN4Science\\MEMS\\微悬臂梁谐振器_几何参数wtlt反演\\data\\norm_scalers_big.pkl",
+  "samples": 5496,
+  "wt_mae": 2.996430055191013e-07,
+  "lt_mae": 7.4827776188612916e-06,
+  "wt_rmse": 8.020360269256344e-07,
+  "lt_rmse": 1.5559213352389634e-05
+}

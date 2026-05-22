@@ -1,0 +1,6 @@
+﻿# Large generated artifacts are excluded from this first GitHub upload.
+*.zip
+*.tar.gz
+__pycache__/
+*.pyc
+.DS_Store

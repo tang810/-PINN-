@@ -1,0 +1,8 @@
+{
+  "mode": "quick",
+  "task": "acdm_cylinder",
+  "data": "simul",
+  "data_path": "data/simul_acdm.npz",
+  "result_image": "results/quick_result.png",
+  "result_fields": "results/quick_result_fields.npz"
+}
